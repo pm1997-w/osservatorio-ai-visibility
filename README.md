@@ -20,6 +20,7 @@ L'**Agent Behavior Lab** è la unit di [Wespo](https://wespo.it/) che misura qua
 |---|---|---|---|---|
 | 2026-11-24 | 72 | 7% | 24% | Baseline (4 motori) |
 | 2026-11-26 | 71 | 11% | 28% | Dopo: schema Organization sito-wide, profili presidiati, consolidamenti |
+| 2026-11-29 | 71 | 9% | 28% | Scansione programmata (4 motori) |
 
 **Fonti più citate dagli assistenti** (run baseline): sito del brand, Sortlist, RevenueBase, guide e directory di settore, Trustpilot.
 
