@@ -27,5 +27,9 @@ L'**Agent Behavior Lab** è la unit di [Wespo](https://wespo.it/) che misura qua
 
 Quasi tutte le discussioni su GEO/AEO si basano su promesse. Qui pubblichiamo numeri misurati su un caso reale, con il metodo dichiarato, aggiornati ogni mese: cosa si muove, dopo quali interventi, e cosa invece non si muove.
 
+## Licenza
+
+I dati di questo repository sono rilasciati con licenza [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.it) (file LICENSE): puoi riusarli, anche a fini commerciali, citando la fonte “Osservatorio AI Visibility — Agent Behavior Lab, Wespo” con link a questa pagina o a https://wespo.it/osservatorio-ai-visibility/.
+
 ---
 *Agent Behavior Lab — Wespo · Reggio Emilia, Italia · [ai.wespo.it](https://ai.wespo.it/) · dati aggregati, nessun dato di clienti.*
